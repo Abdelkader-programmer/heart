@@ -1,0 +1,436 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Boldonse&family=Cairo:wght@200..1000&family=Caprasimo&family=DM+Serif+Text:ital@0;1&family=Dancing+Script:wght@400..700&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Lalezar&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Odibee+Sans&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Reem+Kufi+Fun:wght@400..700&family=Sevillana&family=Teko:wght@300..700&family=Tektur:wght@400..900&family=WDXL+Lubrifont+JP+N&family=WDXL+Lubrifont+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Boldonse&family=Cairo:wght@200..1000&family=Caprasimo&family=DM+Serif+Text:ital@0;1&family=Dancing+Script:wght@400..700&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Lalezar&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Odibee+Sans&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+AU+NSW:wght@100..400&family=Reem+Kufi+Fun:wght@400..700&family=Sevillana&family=Teko:wght@300..700&family=Tektur:wght@400..900&family=WDXL+Lubrifont+JP+N&family=WDXL+Lubrifont+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Boldonse&family=Cairo:wght@200..1000&family=Caprasimo&family=DM+Serif+Text:ital@0;1&family=Dancing+Script:wght@400..700&family=Delius&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Lalezar&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Odibee+Sans&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+AU+NSW:wght@100..400&family=Reem+Kufi+Fun:wght@400..700&family=Sevillana&family=Teko:wght@300..700&family=Tektur:wght@400..900&family=WDXL+Lubrifont+JP+N&family=WDXL+Lubrifont+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Boldonse&family=Cairo:wght@200..1000&family=Caprasimo&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=DM+Serif+Text:ital@0;1&family=Dancing+Script:wght@400..700&family=Delius&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Lalezar&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Odibee+Sans&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+AU+NSW:wght@100..400&family=Reem+Kufi+Fun:wght@400..700&family=Sevillana&family=Teko:wght@300..700&family=Tektur:wght@400..900&family=WDXL+Lubrifont+JP+N&family=WDXL+Lubrifont+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Archivo+Black&family=Boldonse&family=Cairo:wght@200..1000&family=Caprasimo&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=DM+Serif+Text:ital@0;1&family=Dancing+Script:wght@400..700&family=Delius&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Lalezar&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Odibee+Sans&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+AU+NSW:wght@100..400&family=Reem+Kufi+Fun:wght@400..700&family=Sevillana&family=Teko:wght@300..700&family=Tektur:wght@400..900&family=WDXL+Lubrifont+JP+N&family=WDXL+Lubrifont+SC&display=swap');
+
+/* 
+    font-family: "Font Awesome 6 Free";
+    content: "\f249";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: #9abc20;
+*/
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+
+#prand{
+    font-family: "Archivo Black", sans-serif;
+}
+#prand::before{
+    font-family: "Font Awesome 6 Free";
+    content: "\f004";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: red;
+}
+
+#link1::before{
+    font-family: "Font Awesome 6 Free";
+    content: "\f015";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: red;
+}
+
+#link2::before{
+    font-family: "Font Awesome 6 Free";
+    content: "\f46d";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: red;
+}
+
+#link3::before{
+    font-family: "Font Awesome 6 Free";
+    content: "\f0f0";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: red;
+}
+
+#link4::before{
+    font-family: "Font Awesome 6 Free";
+    content: "\f7fa";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: red;
+}
+
+#link5::before{
+    font-family: "Font Awesome 6 Free";
+    content: "\f4be";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: red;
+}
+
+#link6::before{
+    font-family: "Font Awesome 6 Free";
+    content: "\f271";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: red;
+}
+
+#title::after{
+    font-family: "Font Awesome 6 Free";
+    content: "\f004";
+    font-weight: 900; 
+    margin-left: 10px;
+    color: red;
+}
+
+#f-slide{
+    animation: f-slide;
+    animation-timeline: view();
+    animation-range: entry 0 cover 50% ;
+}
+@keyframes f-slide {
+    from{
+        transform: scale(0.25);
+    }
+    to{
+        transform: scale(1);
+    }
+}
+#s-slide{
+    animation: s-slide;
+    animation-timeline: view();
+    animation-range: entry 0 cover 50% ;
+}
+@keyframes s-slide {
+    from{
+        transform: translateX(40px);
+    }
+    to{
+        transform: translateX(0px);
+    }
+}
+
+#title2{
+    animation: title 2s  1;
+}
+@keyframes title {
+    from{
+        transform: scale(0);
+    }
+    to{
+        transform: scale(1);
+    }
+}
+
+.box1{
+    animation: box1 2s  1;
+}
+@keyframes box1 {
+    from{
+        transform: translateX(-30px);
+    }
+    to{
+        transform: translateX(0px);
+    }
+}
+
+.box2{
+    animation: box2 2s  1;
+}
+@keyframes box2 {
+    from{
+        transform: scale(0);
+    }
+    to{
+        transform: scale(1);
+    }
+}
+
+#img1{
+    animation: img1 4s infinite;
+}
+@keyframes img1 {
+    0%{
+        transform: scale(1.2);
+    }
+    25%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.1);
+    }
+    75%{
+        transform: scale(1);
+    }
+    100%{
+        transform: scale(1.2);
+    }
+}
+
+#ptn {
+    transition: all 0.3s ease;
+}
+
+#icon1{
+    display: none;
+}
+#icon2{
+    display: none;
+}
+#icon3{
+    display: none;
+}
+
+#info::after{
+    font-family: "Font Awesome 6 Free";
+    content: "\e4fc  ?";
+    font-weight: 900; 
+    margin-left: 10px;
+    color: red;
+}
+
+#list1{
+    padding-top: 25px;
+}
+#list1::before{
+    font-family: "Font Awesome 6 Free";
+    content: "\e4fc";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: white;
+}
+
+#info2::after{
+    font-family: "Font Awesome 6 Free";
+    content: "\f0f0  ?";
+    font-weight: 900; 
+    margin-left: 10px;
+    color: red;
+}
+
+#info3::before{
+    font-family: "Font Awesome 6 Free";
+    content: "\f508";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: red;
+}
+
+#info4::after{
+    font-family: "Font Awesome 6 Free";
+    content: "\f7fa  ?";
+    font-weight: 900; 
+    margin-left: 10px;
+    color: red;
+}
+
+#list2::before{
+    font-family: "Font Awesome 6 Free";
+    content: "\f7a9";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: white;
+}
+#list2{
+    padding-top: 25px;
+}
+
+#list2{
+    margin-top: 15px;
+}
+
+
+#cher{
+    transform-origin: top;
+    animation: cher 5s infinite;
+}
+@keyframes cher {
+    0%{
+        rotate: 45deg;
+    }
+    25%{
+        rotate: -45deg;
+    }
+    50%{
+        rotate: 45deg;
+    }
+    75%{
+        rotate: -45deg;
+    }
+    100%{
+        rotate: 45deg;
+    }
+}
+
+#info5::after{
+    font-family: "Font Awesome 6 Free";
+    content: "\f4be  ?";
+    font-weight: 900; 
+    margin-left: 10px;
+    color: red;
+}
+
+#info6::after{
+    font-family: "Font Awesome 6 Free";
+    content: "\f271  ?";
+    font-weight: 900; 
+    margin-left: 10px;
+    color: red;
+}
+
+#treet1{
+    display: none;
+}
+#treet2{
+    display: none;
+}
+#treet3{
+    display: none;
+}
+#treet4{
+    display: none;
+}
+#treet5{
+    display: none;
+}
+#treet6{
+    display: none;
+}
+
+#list3{
+    padding-top: 15px;
+}
+
+#list3{
+    margin-top: 25px;
+}
+#list3::before{
+    font-family: "Font Awesome 6 Free";
+    content: "\f70c";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: white;
+}
+
+#foot-icon::before{
+    font-family: "Font Awesome 6 Free";
+    content: "\f21e";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: red;
+}
+
+#prog::before{
+    content: "</";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: red;
+}
+#prog::after{
+    content: ">";
+    font-weight: 900; 
+    margin-left: 10px;
+    color: red;
+}
+
+@media (max-width : 1250px) and (min-width : 768px) {
+    #ul{
+        gap: 10px;
+        margin-left: 0px;
+    }
+    #List{
+        padding-left: 80px;
+        font-size: large;
+    }
+}
+
+@media (max-width : 767px) {
+    #ul{
+        gap: 10px;
+    }
+    #navbarSupportedContent2{
+        margin-left: -225px;
+    }
+    .box2{
+        margin-top: 100px;
+    }
+    #head{
+        margin-top: -1150px;
+    }
+    #back{
+        height: 1200px;
+    }
+    #back2{
+        height: 1200px;
+    }
+    #List{
+        padding-left: 20px;
+        font-size: large;
+    }
+    #prof-photo{
+        height: 400px;
+    }
+    #cher{
+        animation:none;
+    }
+    #form1{
+        font-size: large;
+    }
+    #form2{
+        font-size: large;
+    }
+}
+
+@media (max-width : 400px) {
+    #btntiti{
+        width: 200px;
+        font-size: medium;
+    }
+    #ul{
+        gap: 10px;
+    }
+    #navbarSupportedContent2{
+        margin-left: -225px;
+    }
+    .box2{
+        margin-top: 100px;
+    }
+    #head{
+        margin-top: -1350px;
+    }
+    #back{
+        height: 1400px;
+    }
+    #back2{
+        height: 1400px;
+    }
+    #List{
+        padding-left: 20px;
+        font-size: large;
+    }
+    #prof-photo{
+        height: 400px;
+    }
+    #cher{
+        animation:none;
+    }
+    #form1{
+        font-size: large;
+    }
+    #form2{
+        font-size: large;
+    }
+    #cear{
+        font-size: xx-large;
+    }
+    #prog{
+        font-size: larger;
+    }
+}
+
